@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz o Tunezji</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Quiz o Tunezji</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Strona główna</a></li>
+                <li><a href="galeria.html">Galeria</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <div class="quiz-kontener">
+            <h2>Quiz: Czy znasz Tunezję?</h2>
+            <div class="pytanie">
+                <p>1. Jak nazywa się pustynia zajmująca południową część kraju?</p>
+                <button onclick="sprawdzOdpowiedz(this, false)">Gobi</button>
+                <button onclick="sprawdzOdpowiedz(this, true)">Sahara</button>
+                <button onclick="sprawdzOdpowiedz(this, false)">Kalahari</button>
+            </div>
+            <div class="pytanie">
+                <p>2. W jakim słynnym filmie "wystąpiły" tunezyjskie krajobrazy Matmaty?</p>
+                <button onclick="sprawdzOdpowiedz(this, true)">Gwiezdne Wojny</button>
+                <button onclick="sprawdzOdpowiedz(this, false)">Diuna</button>
+                <button onclick="sprawdzOdpowiedz(this, false)">Indiana Jones</button>
+            </div>
+            <div class="pytanie">
+                <p>3. Jak nazywa się ostra pasta z papryczek chili, popularna w Tunezji?</p>
+                <button onclick="sprawdzOdpowiedz(this, false)">Ajwar</button>
+                <button onclick="sprawdzOdpowiedz(this, true)">Harissa</button>
+                <button onclick="sprawdzOdpowiedz(this, false)">Hummus</button>
+            </div>
+            <div class="pytanie">
+                <p>4. Jakie kolory dominują w miasteczku Sidi Bou Said?</p>
+                <button onclick="sprawdzOdpowiedz(this, false)">Żółty i czerwony</button>
+                <button onclick="sprawdzOdpowiedz(this, false)">Zielony i złoty</button>
+                <button onclick="sprawdzOdpowiedz(this, true)">Biały i niebieski</button>
+            </div>
+            <div class="pytanie">
+                <p>5. Jak nazywa się stolica Tunezji?</p>
+                <button onclick="sprawdzOdpowiedz(this, true)">Tunis</button>
+                <button onclick="sprawdzOdpowiedz(this, false)">Nikozja</button>
+                <button onclick="sprawdzOdpowiedz(this, false)">Casablanca</button>
+            </div>
+            <div class="pytanie">
+                <p>6. Które miasto słynie z najlepiej zachowanego amfiteatru?</p>
+                <button onclick="sprawdzOdpowiedz(this, false)">Kartagina</button>
+                <button onclick="sprawdzOdpowiedz(this, true)">El Djem</button>
+                <button onclick="sprawdzOdpowiedz(this, false)">Hammamet</button>
+            </div>
+            <div class="pytanie">
+                <p>7. Jak nazywa się największa wyspa Tunezji?</p>
+                <button onclick="sprawdzOdpowiedz(this, false)">Kreta</button>
+                <button onclick="sprawdzOdpowiedz(this, true)">Djerba</button>
+                <button onclick="sprawdzOdpowiedz(this, false)">Sycylia</button>
+            </div>
+            <div class="pytanie">
+                <p>8. Czym jest Chebika?</p>
+                <button onclick="sprawdzOdpowiedz(this, false)">Rodzaj kuskusu</button>
+                <button onclick="sprawdzOdpowiedz(this, false)">Tradycyjny taniec</button>
+                <button onclick="sprawdzOdpowiedz(this, true)">Oaza górska</button>
+            </div>
+            <div class="pytanie">
+                <p>9. Jaki owoc jest nazywany "chlebem pustyni"?</p>
+                <button onclick="sprawdzOdpowiedz(this, true)">Daktyl</button>
+                <button onclick="sprawdzOdpowiedz(this, false)">Granat</button>
+                <button onclick="sprawdzOdpowiedz(this, false)">Figa</button>
+            </div>
+            <div class="pytanie">
+                <p>10. Jak nazywa się najbardziej wysunięty na północ punkt w całej Afryce?</p>
+                <button onclick="sprawdzOdpowiedz(this, false)">Przylądek Zielony</button>
+                <button onclick="sprawdzOdpowiedz(this, false)">Przylądek Dobrej Nadziei</button>
+                <button onclick="sprawdzOdpowiedz(this, true)">Przylądek Biały</button>
+            </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
